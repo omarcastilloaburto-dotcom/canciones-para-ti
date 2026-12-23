@@ -3,7 +3,7 @@ console.log("🎵 Canciones para Ti - cargando...");
 
 import { iniciarCorazones } from "./corazones.js";
 
-const API_URL = "http://localhost:3000";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
 
 const loadingDiv = document.getElementById("loading");
 const diasContainer = document.getElementById("dias-container");
