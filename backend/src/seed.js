@@ -106,7 +106,7 @@ const canciones = [
   },
   {
     numero: 12,
-    fechaDesbloqueo: new Date("2027-01-04T18:00:00Z"), // 4 ene 12pm - DÍA D
+    fechaDesbloqueo: new Date("2026-01-04T18:00:00Z"), // 4 ene 12pm - DÍA D
     tituloCancion: "Contigo Aprendí",
     artista: "Guitarras de Luna",
     spotifyId: "47NvUPEO2wIsUrAt1dNRfq",
