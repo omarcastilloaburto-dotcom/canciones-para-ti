@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canciones para Ti</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Canciones para Ti</h1>
+        <p class="subtitle">Cada día una canción, cada canción un recuerdo</p>
+      </header>
+
+      <main>
+        <div id="loading" class="loading">
+          <p>Cargando canciones...</p>
+        </div>
+
+        <div
+          id="dias-container"
+          class="dias-container"
+          style="display: none"
+        ></div>
+
+        <div id="error" class="error" style="display: none">
+          <p>Error al cargar las canciones</p>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
